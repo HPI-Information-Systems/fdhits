@@ -1,0 +1,19 @@
+[package]
+name = "dppython"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+[lib]
+name = "fddiscovery"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.16.5", features = ["extension-module"] }
+arrow = { version = "17.0" }
+libc = { version = "0.2" }
+fddiscovery = { path = "../discovery" }
+plistore = { path = "../plistore" }
+
+[profile.release]
+lto = true

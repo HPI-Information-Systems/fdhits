@@ -1,0 +1,9 @@
+[workspace]
+
+members = [
+    "discovery",
+    "dppython",
+    "hittingset",
+    "plistore",
+    "runner"
+]
